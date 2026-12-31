@@ -1,6 +1,6 @@
 # VESPER: The World Below
 
-A survival horror mod for **Fallout: New Vegas** (PC, Steam). Early test version, only for friends.
+A survival horror mod for **Fallout: New Vegas** (PC, Steam). Early test version. You need your own copy of the game.
 
 ## How to install
 
@@ -23,4 +23,11 @@ Windows Settings > Apps > **VESPER: The World Below** > Uninstall. Your own mods
 
 More help is in **Read me first.txt** in the unzipped folder.
 
-Made with xNVSE, JIP LN NVSE Plugin and the FNV 4GB patch by their authors. Please don't pass it on.
+## Credits
+
+This is a free fan project. It is not connected to Bethesda or Obsidian, and Fallout: New Vegas belongs to its owners. The mod includes two tools by other authors:
+
+- [xNVSE](https://github.com/xNVSE/NVSE) by the xNVSE team
+- [JIP LN NVSE Plugin](https://github.com/jazzisparis/JIP-LN-NVSE) by jazzisparis (GPL-3.0, source code at that link)
+
+It also makes the same change to the game's program as the FNV 4GB patch.
